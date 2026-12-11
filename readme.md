@@ -1,154 +1,100 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,100:6366f1&height=200&section=header&text=Parth%20Sood&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Data%20Scientist%20%7C%20AI%20Engineer%20%7C%20Builder&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:1e3a5f&height=190&text=Parth%20Sood&fontSize=54&fontColor=e2e8f0&fontAlignY=38&desc=I%20build%20memory%20for%20AI%20agents%20%E2%80%94%20and%20I%20measure%20it.&descSize=18&descAlignY=62" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0891B2&center=true&vCenter=true&width=600&lines=Building+the+memory+layer+agents+need+%F0%9F%A4%96;RAG+%E2%86%92+Memory+%E2%86%92+Context+%E2%86%92+Agents;LangGraph+%7C+MCP+%7C+FastAPI;From+ISRO+satellites+to+production+AI+agents+%F0%9F%9B%B0%EF%B8%8F" alt="Typing SVG" />
-</a>
+**AI / ML Engineer** · Pune, India · Open to remote
+
+[Portfolio](http://parth-sood-portfolio-3gux.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/parth-sood) &nbsp;·&nbsp; [Email](mailto:parthsood45@gmail.com) &nbsp;·&nbsp; [X](https://www.x.com/_welp_moriarty)
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-parth--sood-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-sood)
-[![GitHub](https://img.shields.io/badge/GitHub-psood708-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/psood708)
-[![Twitter](https://img.shields.io/badge/Twitter-_welp_moriarty-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://www.x.com/_welp_moriarty)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](http://parth-sood-portfolio-3gux.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-parthsood45@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parthsood45@gmail.com)
-[![Open to Remote](https://img.shields.io/badge/Open%20to-Remote%20Roles-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](mailto:parthsood45@gmail.com)
+<table>
+<tr>
+<td align="center" width="20%"><h2>55%</h2><sub>lower query latency<br/>over 10M+ clinical records</sub></td>
+<td align="center" width="20%"><h2>38%</h2><sub>fewer false alarms on<br/>ISRO satellite telemetry</sub></td>
+<td align="center" width="20%"><h2>98%</h2><sub>recall at 1M vectors,<br/>HNSW built from scratch</sub></td>
+<td align="center" width="20%"><h2>2×</h2><sub>more high-value targets<br/>than a rule-based system</sub></td>
+<td align="center" width="20%"><h2>10TB+</h2><sub>raw telemetry through<br/>air-gapped pipelines</sub></td>
+</tr>
+</table>
 
 </div>
 
----
+<br/>
 
-## 🧠 About Me
+> Most AI assistants forget you the moment the tab closes.
+> I work on the layer underneath: **retrieval, memory and context**.
+> I don't call a piece of work done until it has a number attached.
 
-```python
-parth = {
-    "role":        "AI/ML Engineer — Agentic Systems & Memory Architectures",
-    "location":    "Pune, India 🇮🇳 (open to remote)",
-    "focus":       ["Agent Memory & Context Engineering", "Production RAG", "Eval Rigor"],
-    "currently":   "Shipping MemoryWeave as a production MCP server + benchmarking on LOCOMO",
-    "background":  ["ML Research @ ISRO", "B.Tech CE @ PDEU (9.41 CGPA)"],
-    "interests":   ["Quantitative Finance", "Algo Trading", "Low-level Systems"],
-    "languages":   ["Python", "Rust", "C++", "TypeScript", "Go"],
-}
+<br/>
+
+## Evidence
+
+#### Aspect Ratio — Data Science Analyst · 2025 → now
+
+| What I built | What changed |
+|---|---|
+| RAG pipeline + NLP cohort system (PubMedBERT embeddings, metadata indexing, chunking) over 10M+ records | **55%** lower analyst query latency |
+| Physician referral knowledge graph with hybrid retrieval (dense embeddings + graph traversal) | **2×** more high-value targets than rule-based; fewer hallucinations in LLM outputs |
+| Unsupervised patient segmentation over 500K+ clinical notes (BioBERT + UMAP) | **12** prescribing clusters found; **20%** lower targeting spend |
+| Led a team of 3 building the Patient Insights Engine on Databricks | **2×** faster onboarding across teams |
+
+#### ISRO, Space Applications Centre — ML Research Intern · 2024
+
+| What I built | What changed |
+|---|---|
+| PySpark streaming ingestion in an air-gapped, mission-critical environment | **10TB+** of raw satellite telemetry processed |
+| Kalman-filter anomaly detection with calibrated confidence and tiered alerts | **38%** fewer false positives · **45%** faster Spark training |
+
+#### MoMacMo — ML Engineer Intern · 2023 → 2024
+
+| What I built | What changed |
+|---|---|
+| Seismic dissimilarity pipeline (DTW, cross-correlation, Bi-LSTM) on geophone waveforms | **40%** higher anomaly-detection accuracy |
+| Moved a monolith to containerized AWS microservices for real-time scoring | Powered client demos behind a **35%** quarterly profitability increase |
+
+<br/>
+
+## Built in public
+
+### [MemoryWeave](https://github.com/psood708/memory-weave): long-term memory for LLM agents
+
+*The flagship. It remembers what matters and forgets the rest, inside a fixed token budget.*
+
+```
+  ingest ──▶ score ──▶ extract ──▶ rank ──▶ respond        5 LangGraph agents
+                │                     │
+     importance + decay        vector search ──▶ 1–2 hop graph traversal
+     (forgetting curve)        Hebbian reinforcement on what gets recalled
+                                      │
+                              ≤ 2K-token context budget
 ```
 
----
+- **Measured:** eval scripts score retrieval precision and token efficiency on 20 labeled test queries
+- **Next proof:** LOCOMO long-context memory benchmark (running) · production MCP server (in progress)
 
-## 🚀 Featured Project
+### [HNSW Vector Search](https://github.com/psood708/HNSW_Vector_DB): a vector index built from scratch
 
-<div align="center">
+**98% recall at 1M vectors** · **40% lower query latency** than baseline · parameters tuned by grid search (M=16, ef_construction=128) · no managed vector DB
 
-### 🧵 [MemoryWeave](https://github.com/psood708/memory-weave) — AI Memory Architecture
+### [Agent Readiness](https://github.com/psood708/agent-sites): scores how readable a website is to AI agents
 
-*Most AI assistants forget you the moment the tab closes. MemoryWeave doesn't.*
+**~2s per URL** across **1K+** real URLs · 8 async checks (llms.txt, JSON-LD, robots AI directives, OpenGraph…) · **100% CI pass rate**, zero failed deploys
 
-</div>
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    MemoryWeave Architecture                  │
-├─────────────────┬───────────────────┬───────────────────────┤
-│  ⚡ Working Mem  │  📼 Episodic Mem  │  🕸️  Semantic Mem     │
-│     Redis        │  ChromaDB+Qdrant  │  PostgreSQL + KG      │
-│  (in-session)    │  (vector search)  │  (entity relations)   │
-└─────────────────┴───────────────────┴───────────────────────┘
-         ↑                  ↑                    ↑
-         └──────────────────┴────────────────────┘
-                   5 LangGraph Agents
-         (ingest → score → extract → rank → respond)
-```
-
-**Stack:** LangGraph · FastAPI · Next.js · ChromaDB · PostgreSQL · Redis · Qdrant · Claude Sonnet · LangSmith
-
-📈 **Benchmarking:** running against LOCOMO (long-context memory benchmark) — results incoming.
-🔌 **In progress:** exposing MemoryWeave as a production MCP server.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
----
-
-## ⚒️ Tech Stack
-
-<details>
-<summary><b>🤖 AI / ML</b></summary>
 <br/>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+## Receipts pending
 
-</details>
+| Work | Status |
+|---|---|
+| MemoryWeave on LOCOMO | Benchmark running; results will be posted here |
+| MemoryWeave MCP server | In progress |
+| Agent eval harness: golden-dataset regression tests for agent pipelines | Planned |
 
-<details>
-<summary><b>🛠️ Backend & Infra</b></summary>
 <br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>🎨 Frontend</b></summary>
-<br/>
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>☁️ Cloud & Tools</b></summary>
-<br/>
-
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
-</details>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=psood708&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=6366f1&bg_color=0d1117&hide_border=true&show_icons=true&rank_icon=github" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=psood708&langs_count=8&title_color=0891b2&text_color=ffffff&icon_color=6366f1&bg_color=0d1117&hide_border=true&locale=en&custom_title=Top%20Languages&layout=compact" height="165"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=psood708&stroke=6366f1&background=0d1117&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=6b7280&hide_border=true" width="49%"/>
-
-</div>
-
----
-
-## 🏗️ What I'm Building
-
-| Project | Description | Stack | Status |
-|--------|-------------|-------|--------|
-| 🧵 [MemoryWeave](https://github.com/psood708/memory-weave) | 3-tier cognitive AI memory architecture | LangGraph · Qdrant · PostgreSQL · KG | Benchmarking (LOCOMO) |
-| 🔌 MemoryWeave MCP Server | Exposing MemoryWeave as a production MCP server | MCP · Python · FastAPI | In progress |
-| 🦀 [HNSW Vector DB](https://github.com/psood708/HNSW_Vector_DB) | From-scratch HNSW index — 98% recall @ 1M vectors | Rust · Python | Complete |
-| 🧪 Agent Eval Harness | Golden-dataset regression testing for agent pipelines | LangSmith · Python | Planned |
 
 ---
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0891b2&height=100&section=footer" width="100%"/>
-
+<sub>B.Tech Computer Engineering, PDEU · CGPA 9.41 / 10 &nbsp;|&nbsp; Python · C++ · Go · SQL</sub>
 </div>
