@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Parth Sood — I build memory for AI agents, and I measure it."/>
+<img src="./header.svg" width="100%" alt="Parth Sood — I build memory for AI agents, and I measure it."/>
 
 <a href="http://parth-sood-portfolio-3gux.vercel.app/"><img src="https://img.shields.io/badge/portfolio-%E2%86%97-38BDF8?style=flat-square&labelColor=0B1020"/></a>
 <a href="https://www.linkedin.com/in/parth-sood"><img src="https://img.shields.io/badge/linkedin-%E2%86%97-A78BFA?style=flat-square&labelColor=0B1020"/></a>
@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-<img src="./assets/proof.svg" width="100%" alt="55% lower query latency (Aspect Ratio) · 38% fewer false alarms (ISRO) · 40% higher anomaly-detection accuracy (MoMacMo) · 2K-token budget, 5 agents (MemoryWeave) · 98% recall at 1M vectors (HNSW, Rust) · ~2s per-URL audit (Agent Readiness)"/>
+<img src="./proof.svg" width="100%" alt="55% lower query latency (Aspect Ratio) · 38% fewer false alarms (ISRO) · 40% higher anomaly-detection accuracy (MoMacMo) · 2K-token budget, 5 agents (MemoryWeave) · 98% recall at 1M vectors (HNSW, Rust) · ~2s per-URL audit (Agent Readiness)"/>
 
 </div>
 
@@ -21,7 +21,7 @@
 
 <br/>
 
-<img src="./assets/s1.svg" width="100%" alt="01 — Evidence"/>
+<img src="./s1.svg" width="100%" alt="01 — Evidence"/>
 
 #### 🟦 Aspect Ratio — Data Science Analyst · `2025 → now`
 
@@ -48,13 +48,13 @@
 
 <br/>
 
-<img src="./assets/s2.svg" width="100%" alt="02 — Built in public"/>
+<img src="./s2.svg" width="100%" alt="02 — Built in public"/>
 
 ### 🟪 [MemoryWeave](https://github.com/psood708/memory-weave): long-term memory for LLM agents
 
 *The flagship. It remembers what matters and forgets the rest, inside a fixed token budget.*
 
-<img src="./assets/memoryweave.svg" width="100%" alt="MemoryWeave pipeline: ingest → score → extract → rank → respond, with decay-based forgetting, vector-to-graph retrieval, and a 2,000-token context budget"/>
+<img src="./memoryweave.svg" width="100%" alt="MemoryWeave pipeline: ingest → score → extract → rank → respond, with decay-based forgetting, vector-to-graph retrieval, and a 2,000-token context budget"/>
 
 - **Measured:** eval scripts score retrieval precision and token efficiency on 20 labeled test queries
 - **Next proof:** LOCOMO long-context memory benchmark (running) · production MCP server (in progress)
@@ -69,7 +69,7 @@
 
 <br/>
 
-<img src="./assets/s3.svg" width="100%" alt="03 — Receipts pending"/>
+<img src="./s3.svg" width="100%" alt="03 — Receipts pending"/>
 
 | Work | Status |
 |---|---|
@@ -80,5 +80,5 @@
 <br/>
 
 <div align="center">
-<a href="mailto:parthsood45@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Building agents that remember? Let's talk."/></a>
+<a href="mailto:parthsood45@gmail.com"><img src="./footer.svg" width="100%" alt="Building agents that remember? Let's talk."/></a>
 </div>
