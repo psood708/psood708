@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320">
+<defs>
+  <radialGradient id="g1" cx="78%" cy="40%" r="55%"><stop offset="0" stop-color="#7C3AED" stop-opacity=".35"/><stop offset="1" stop-color="#0B1020" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="10%" cy="100%" r="50%"><stop offset="0" stop-color="#0EA5E9" stop-opacity=".25"/><stop offset="1" stop-color="#0B1020" stop-opacity="0"/></radialGradient>
+  <linearGradient id="hot" x1="0" x2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#FB7185"/></linearGradient>
+  <style>
+    .p{animation:p 3s ease-in-out infinite}
+    .p2{animation:p 3s ease-in-out 1s infinite}
+    .p3{animation:p 3s ease-in-out 2s infinite}
+    @keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+    .e{stroke-dasharray:4 6;animation:d 2.4s linear infinite}
+    @keyframes d{to{stroke-dashoffset:-20}}
+  </style>
+</defs>
+<rect width="1000" height="320" rx="18" fill="#0B1020"/>
+<rect width="1000" height="320" rx="18" fill="url(#g1)"/>
+<rect width="1000" height="320" rx="18" fill="url(#g2)"/>
+
+<!-- memory graph -->
+<g stroke="#334155" stroke-width="1.4">
+  <line x1="640" y1="90" x2="740" y2="60"/><line x1="740" y1="60" x2="850" y2="110"/>
+  <line x1="640" y1="90" x2="700" y2="170"/><line x1="700" y1="170" x2="850" y2="110"/>
+  <line x1="850" y1="110" x2="920" y2="200"/><line x1="700" y1="170" x2="800" y2="230"/>
+  <line x1="800" y1="230" x2="920" y2="200"/><line x1="600" y1="220" x2="700" y2="170"/>
+  <line x1="740" y1="60" x2="700" y2="170"/>
+</g>
+<g stroke-width="2" fill="none">
+  <line class="e" x1="640" y1="90" x2="700" y2="170" stroke="#A78BFA"/>
+  <line class="e" x1="700" y1="170" x2="850" y2="110" stroke="#38BDF8"/>
+  <line class="e" x1="850" y1="110" x2="920" y2="200" stroke="#34D399"/>
+</g>
+<circle cx="640" cy="90" r="9" fill="#A78BFA" class="p"/>
+<circle cx="740" cy="60" r="6" fill="#FB923C" class="p2"/>
+<circle cx="850" cy="110" r="11" fill="#38BDF8" class="p3"/>
+<circle cx="700" cy="170" r="14" fill="#A78BFA"/>
+<circle cx="700" cy="170" r="24" fill="none" stroke="#A78BFA" stroke-opacity=".4" class="p"/>
+<circle cx="920" cy="200" r="7" fill="#34D399" class="p"/>
+<circle cx="800" cy="230" r="8" fill="#F87171" class="p2"/>
+<circle cx="600" cy="220" r="5" fill="#FACC15" class="p3"/>
+<text x="716" y="196" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#94A3B8">recall</text>
+<text x="862" y="98" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#94A3B8">context</text>
+<text x="612" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#94A3B8">memory</text>
+
+<!-- text -->
+<text x="56" y="82" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="2.5" fill="#38BDF8">AI / ML ENGINEER  ·  PUNE  ·  OPEN TO REMOTE</text>
+<text x="52" y="160" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="72" font-weight="800" fill="#F8FAFC" letter-spacing="-1.5">Parth Sood</text>
+<text x="56" y="210" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="24" fill="#CBD5E1">I build memory for AI agents —</text>
+<text x="56" y="244" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="url(#hot)">and I measure it.</text>
+
+<!-- palette signature -->
+<g transform="translate(56,280)">
+  <rect width="40" height="5" rx="2.5" fill="#38BDF8"/><rect x="46" width="40" height="5" rx="2.5" fill="#FB923C"/>
+  <rect x="92" width="40" height="5" rx="2.5" fill="#F87171"/><rect x="138" width="40" height="5" rx="2.5" fill="#A78BFA"/>
+  <rect x="184" width="40" height="5" rx="2.5" fill="#34D399"/><rect x="230" width="40" height="5" rx="2.5" fill="#FACC15"/>
+</g>
+</svg>

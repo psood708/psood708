@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120">
+<rect width="1000" height="120" rx="18" fill="#0B1020"/>
+<text x="500" y="52" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">Building agents that remember? Let's talk.</text>
+<text x="500" y="80" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.5" fill="#64748B">B.TECH COMPUTER ENGINEERING · PDEU · CGPA 9.41 / 10</text>
+<g transform="translate(365,98)">
+  <rect width="40" height="5" rx="2.5" fill="#38BDF8"/><rect x="46" width="40" height="5" rx="2.5" fill="#FB923C"/>
+  <rect x="92" width="40" height="5" rx="2.5" fill="#F87171"/><rect x="138" width="40" height="5" rx="2.5" fill="#A78BFA"/>
+  <rect x="184" width="40" height="5" rx="2.5" fill="#34D399"/><rect x="230" width="40" height="5" rx="2.5" fill="#FACC15"/>
+</g>
+</svg>

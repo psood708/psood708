@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 388" width="1000" height="388">
+<rect width="1000" height="388" rx="18" fill="#0B1020"/>
+<text x="28" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="2.5" fill="#64748B">THE NUMBERS  —  EVERY CLAIM BELOW IS BACKED BY THE WORK</text>
+<g transform="translate(28,60)">
+  <rect width="312" height="150" rx="14" fill="#111832" stroke="#1E2A4A"/>
+  <rect x="0" y="22" width="4" height="106" rx="2" fill="#38BDF8"/>
+  <text x="26" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#38BDF8">ASPECT RATIO</text>
+  <text x="24" y="92" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" fill="#38BDF8" letter-spacing="-1">55%</text>
+  <text x="26" y="118" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#CBD5E1">lower query latency over</text>
+  <text x="26" y="137" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#94A3B8">10M+ clinical records</text>
+</g>
+<g transform="translate(344,60)">
+  <rect width="312" height="150" rx="14" fill="#111832" stroke="#1E2A4A"/>
+  <rect x="0" y="22" width="4" height="106" rx="2" fill="#FB923C"/>
+  <text x="26" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#FB923C">ISRO · SAC</text>
+  <text x="24" y="92" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" fill="#FB923C" letter-spacing="-1">38%</text>
+  <text x="26" y="118" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#CBD5E1">fewer false alarms on</text>
+  <text x="26" y="137" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#94A3B8">satellite telemetry</text>
+</g>
+<g transform="translate(660,60)">
+  <rect width="312" height="150" rx="14" fill="#111832" stroke="#1E2A4A"/>
+  <rect x="0" y="22" width="4" height="106" rx="2" fill="#F87171"/>
+  <text x="26" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#F87171">MOMACMO</text>
+  <text x="24" y="92" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" fill="#F87171" letter-spacing="-1">40%</text>
+  <text x="26" y="118" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#CBD5E1">higher anomaly-detection</text>
+  <text x="26" y="137" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#94A3B8">accuracy on seismic data</text>
+</g>
+<g transform="translate(28,222)">
+  <rect width="312" height="150" rx="14" fill="#111832" stroke="#1E2A4A"/>
+  <rect x="0" y="22" width="4" height="106" rx="2" fill="#A78BFA"/>
+  <text x="26" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#A78BFA">MEMORYWEAVE</text>
+  <text x="24" y="92" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" fill="#A78BFA" letter-spacing="-1">2K</text>
+  <text x="26" y="118" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#CBD5E1">token budget, 5 agents —</text>
+  <text x="26" y="137" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#94A3B8">memory that forgets on purpose</text>
+</g>
+<g transform="translate(344,222)">
+  <rect width="312" height="150" rx="14" fill="#111832" stroke="#1E2A4A"/>
+  <rect x="0" y="22" width="4" height="106" rx="2" fill="#34D399"/>
+  <text x="26" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#34D399">HNSW · RUST</text>
+  <text x="24" y="92" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" fill="#34D399" letter-spacing="-1">98%</text>
+  <text x="26" y="118" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#CBD5E1">recall at 1M vectors,</text>
+  <text x="26" y="137" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#94A3B8">index written from scratch</text>
+</g>
+<g transform="translate(660,222)">
+  <rect width="312" height="150" rx="14" fill="#111832" stroke="#1E2A4A"/>
+  <rect x="0" y="22" width="4" height="106" rx="2" fill="#FACC15"/>
+  <text x="26" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#FACC15">AGENT READINESS</text>
+  <text x="24" y="92" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" fill="#FACC15" letter-spacing="-1">~2s</text>
+  <text x="26" y="118" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#CBD5E1">per-URL audit across</text>
+  <text x="26" y="137" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#94A3B8">1K+ production URLs</text>
+</g>
+</svg>
